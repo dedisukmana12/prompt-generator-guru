@@ -1,0 +1,6 @@
+{
+  "name": "GuruPrompter — Studio Prompt AI Guru Indonesia",
+  "description": "Koleksi 18 generator prompt pembelajaran terstruktur untuk guru Indonesia lintas jenjang PAUD, SD, SMP, SMA, dan SMK: RPP, Asesmen, LKPD, MPI, Video, Poster, Deck, Bahan Ajar, CBT, dan Rantai LK 6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
